@@ -1,0 +1,2 @@
+# Tauri cargo config
+# No explicit linker needed - use vcvars64.bat when building
